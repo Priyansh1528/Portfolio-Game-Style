@@ -33,7 +33,6 @@ Make sure you have Node.js installed on your system.
 
 ```bash
 git clone https://github.com/Priyansh1528/game-styled-portfolio.git
-cd game-styled-portfolio
 ```
 
 2. Install dependencies:
