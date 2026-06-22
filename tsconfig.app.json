@@ -21,9 +21,6 @@
       "@/*": ["./src/*"]
     },
 
-    /* Suppress TypeScript 5 deprecation warning */
-    "ignoreDeprecations": "5.0",
-
     /* Linting */
     "strict": false,
     "noImplicitAny": false,
